@@ -1,0 +1,83 @@
+name: Story
+description: User story — functionality expressed as a user goal
+labels: []
+type: Story
+body:
+  - type: markdown
+    attributes:
+      value: "## Story"
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto
+      description: One-line description of what this story delivers.
+      placeholder: "As a [user], I want [goal] so that [benefit]."
+    validations:
+      required: true
+  - type: input
+    id: epic
+    attributes:
+      label: Epic de referencia
+      description: "Parent epic issue number (e.g., #42)"
+      placeholder: "#"
+    validations:
+      required: false
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo
+      description: Numbered list of deliverables.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: Ubicacion
+      description: Files, modules, or services affected.
+      placeholder: |
+        - **Service:** service-name
+        - **File:** `path/to/file`
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Detalles de implementacion
+      description: Technical details, data models, logic, pseudocode.
+    validations:
+      required: false
+  - type: textarea
+    id: references
+    attributes:
+      label: Referencia
+      description: Links to PRD, mockups, existing patterns, or related issues.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de exito
+      description: Numbered, testable acceptance criteria.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: dropdown
+    id: estimate
+    attributes:
+      label: Estimacion (dias)
+      options:
+        - "0.25"
+        - "0.5"
+        - "1"
+        - "2"
+        - "3"
+        - "5"
+    validations:
+      required: false
