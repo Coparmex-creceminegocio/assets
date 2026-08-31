@@ -1,0 +1,69 @@
+name: Bug
+description: An unexpected problem or behavior
+labels: []
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: "## Bug Report"
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripcion
+      description: What happened vs what was expected.
+      placeholder: |
+        **Comportamiento actual:** ...
+        **Comportamiento esperado:** ...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Pasos para reproducir
+      description: Step-by-step reproduction.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: Ubicacion
+      description: Where in the codebase the bug likely lives.
+      placeholder: |
+        - **Service:** service-name
+        - **File:** `path/to/file`
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidencia
+      description: Screenshots, logs, error messages.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de exito
+      description: How to verify the fix works.
+      value: |
+        1.
+        2.
+    validations:
+      required: true
+  - type: dropdown
+    id: estimate
+    attributes:
+      label: Estimacion (dias)
+      options:
+        - "0.25"
+        - "0.5"
+        - "1"
+        - "2"
+        - "3"
+        - "5"
+    validations:
+      required: false
