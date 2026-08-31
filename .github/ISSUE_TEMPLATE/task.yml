@@ -1,0 +1,70 @@
+name: Task
+description: A specific piece of work
+labels: []
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: "## Task"
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto
+      description: One-line description of what this task accomplishes.
+    validations:
+      required: true
+  - type: input
+    id: epic
+    attributes:
+      label: Epic de referencia
+      description: "Parent epic issue number (e.g., #42)"
+      placeholder: "#"
+    validations:
+      required: false
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo
+      description: Numbered list of deliverables.
+      value: |
+        1.
+        2.
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: Ubicacion
+      description: Files, modules, or services affected.
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Detalles de implementacion
+      description: Technical details, pseudocode, or step-by-step plan.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de exito
+      description: Numbered, testable criteria.
+      value: |
+        1.
+        2.
+    validations:
+      required: true
+  - type: dropdown
+    id: estimate
+    attributes:
+      label: Estimacion (dias)
+      options:
+        - "0.25"
+        - "0.5"
+        - "1"
+        - "2"
+        - "3"
+        - "5"
+    validations:
+      required: false
