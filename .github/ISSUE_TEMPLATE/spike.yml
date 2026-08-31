@@ -1,0 +1,63 @@
+name: Spike
+description: Research or investigation task
+labels: []
+type: Spike
+body:
+  - type: markdown
+    attributes:
+      value: "## Spike"
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto
+      description: What question or uncertainty this spike resolves.
+    validations:
+      required: true
+  - type: input
+    id: epic
+    attributes:
+      label: Epic de referencia
+      description: "Parent epic issue number (e.g., #42)"
+      placeholder: "#"
+    validations:
+      required: false
+  - type: textarea
+    id: questions
+    attributes:
+      label: Preguntas a resolver
+      description: Specific questions this spike must answer.
+      value: |
+        1.
+        2.
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Enfoque
+      description: How to investigate — what to read, test, prototype, or benchmark.
+    validations:
+      required: false
+  - type: textarea
+    id: output
+    attributes:
+      label: Output esperado
+      description: What the spike produces (document, PoC, decision, recommendation).
+      placeholder: |
+        - [ ] Decision document / recommendation
+        - [ ] Prototype (if applicable)
+        - [ ] Tickets generated from findings
+    validations:
+      required: true
+  - type: dropdown
+    id: timebox
+    attributes:
+      label: Timebox (dias)
+      description: Maximum time to spend on this spike.
+      options:
+        - "0.5"
+        - "1"
+        - "2"
+        - "3"
+    validations:
+      required: true
