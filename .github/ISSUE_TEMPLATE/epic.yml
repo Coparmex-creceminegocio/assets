@@ -1,0 +1,67 @@
+name: Epic
+description: Large feature or initiative grouping related issues
+labels: []
+type: Epic
+body:
+  - type: markdown
+    attributes:
+      value: "## Epic"
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto
+      description: What this epic delivers and why.
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo
+      description: High-level deliverables this epic covers.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Alcance
+      description: What's in scope and what's explicitly out of scope.
+      placeholder: |
+        **En alcance:**
+        -
+
+        **Fuera de alcance:**
+        -
+    validations:
+      required: false
+  - type: textarea
+    id: sub_issues
+    attributes:
+      label: Sub-issues planificados
+      description: Checklist of child issues (use tasklist format).
+      placeholder: |
+        - [ ] #issue-num — Description
+        - [ ] #issue-num — Description
+    validations:
+      required: false
+  - type: textarea
+    id: references
+    attributes:
+      label: Referencia
+      description: Links to PRD, mockups, design docs, or related epics.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de exito
+      description: How to know the epic is complete.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
